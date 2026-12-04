@@ -59,13 +59,21 @@ Act as a personal productivity assistant. Create a daily schedule for a student 
 # Expected Output:
 
 6:00 AM – Wake up and get ready
+
 8:00 AM – Attend college
+
 4:00 PM – Return home and take rest
+
 5:00 PM – Complete assignments
+
 6:00 PM – Study for examinations
+
 7:30 PM – Personal activities
+
 8:30 PM – Dinner
+
 9:00 PM – Revise important topics
+
 10:00 PM – Sleep
 
 # 3. ADVANCED PROMPT:
